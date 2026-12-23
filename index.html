@@ -338,8 +338,12 @@ sl.addEventListener('scroll',()=>{const i=Math.round(sl.scrollLeft/sl.clientWidt
 $('#prv').addEventListener('click',e=>{e.preventDefault();go(idx-1)});
 $('#nxt').addEventListener('click',e=>{e.preventDefault();go(idx+1)});
 sl.addEventListener('keydown',e=>{if(e.key=='ArrowLeft'){e.preventDefault();go(idx-1)}if(e.key=='ArrowRight'){e.preventDefault();go(idx+1)}});
-function setFilter(type,val){filter=type?{type,val}:null;closePop();closeLB();renderSlider();$('#slider').scrollIntoView({behavior:'smooth'})}
-function gotoPhoto(id){closePop();closeLB();if(!list.some(p=>p.id==id)){filter=null;renderSlider()}$('#slider').scrollIntoView({behavior:'smooth'});requestAnimationFrame(()=>go(list.findIndex(p=>p.id==id)))}
+function setFilter(type,val){filter=type?{type,val}:null;closePop();closeLB();renderSlider();requestAnimationFrame(()=>$('#slider').scrollIntoView({behavior:'smooth',block:'start'}))}
+/* мгновенно листаем галерею, потом плавно везём страницу к ней (две плавные прокрутки сразу телефон не делает) */
+const jump=(el,x)=>{el.style.scrollBehavior='auto';el.scrollLeft=x;el.style.scrollBehavior=''};
+function gotoPhoto(id){closePop();closeLB();if(!list.some(p=>p.id==id)){filter=null;renderSlider()}
+  idx=Math.max(0,list.findIndex(p=>p.id==id));jump(sl,idx*sl.clientWidth);showMeta();
+  requestAnimationFrame(()=>$('#slider').scrollIntoView({behavior:'smooth',block:'start'}))}
 
 /* ====== ГОЛОСОВАНИЕ: второй слайдер ====== */
 const vsl=$('#vsl');let vidx=0,votes={};
@@ -477,7 +481,7 @@ document.addEventListener('click',e=>{
   else if(d.goto)gotoPhoto(d.goto);
   else if(d.filter)setFilter(d.filter,d.val);
   else if(d.vote)castVote(d.vote);
-  else if(d.vgo){vgo(+d.vgo);vsl.scrollIntoView({behavior:'smooth',block:'center'})}
+  else if(d.vgo){vidx=+d.vgo;jump(vsl,vidx*vsl.clientWidth);requestAnimationFrame(()=>vsl.scrollIntoView({behavior:'smooth',block:'center'}))}
   else if(d.cm){calM=Math.min(11,Math.max(0,calM+ +d.cm));openDate(null)}
   else if(d.jump){const el=document.getElementById(d.jump);el.scrollIntoView({behavior:'smooth'});const f=el.querySelector('input');if(f&&el.tagName=='FORM')f.focus({preventScroll:true})}
 });
