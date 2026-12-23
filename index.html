@@ -14,7 +14,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;font:15px/1.55 Arial,Helvetica,sans-serif;color:#222;background:#552f15 conic-gradient(#4b2911 25%,#61381a 0 50%,#4b2911 0 75%,#61381a 0) 0 0/26px 26px;overflow-x:clip}
 a{color:var(--link)}a:hover{color:#c0392b}
-button{font:inherit;cursor:pointer;color:#222}
+button{font:inherit;cursor:pointer;color:#222;touch-action:manipulation}a{touch-action:manipulation}
 input,textarea,select{color:#222;background-color:#fff;caret-color:#222;-webkit-text-fill-color:#222}::placeholder{color:#888;-webkit-text-fill-color:#888;opacity:1}
 :focus-visible{outline:3px solid #ffd23c;outline-offset:2px}
 .wrap{max-width:1170px;margin:20px auto 30px;padding:0 12px}
@@ -127,6 +127,8 @@ img.ph{object-fit:cover;border:0;display:block;background:#1a1a1a}img.ph.big{obj
 .vrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px}
 .vb{flex:1;min-width:140px;height:16px;background:#eee;border:1px solid #bbb}.vb i{display:block;height:100%;background:var(--teal)}
 .vbtn{background:var(--cream);border:2px outset #e2c28f;padding:8px 18px;font-weight:bold;color:#333}
+.vmsg{font-size:14px;color:var(--teal);font-weight:bold;min-height:1.2em;margin-top:6px}
+.vbtn{min-height:44px}.vbtn:disabled{opacity:.6;cursor:wait}
 .vbtn.my{background:var(--org);color:#fff;border-style:inset}
 .res{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
 .res td{padding:5px 6px;border-top:1px solid #eee}.res td:nth-child(2){width:50%}
@@ -344,7 +346,7 @@ const vsl=$('#vsl');let vidx=0,votes={};
 if(!NOMINEES.length){$('#vsl').innerHTML='<p class="mut" style="padding:20px;text-align:center;border:1px dashed #d9a066">Номинанты скоро появятся — следи за обновлениями!</p>';document.querySelector('#vote .snav').hidden=true;document.querySelector('#vote .in>b').hidden=true;}
 vsl.innerHTML=NOMINEES.map(([id,why],i)=>{const p=byId[id];return `<div class="vs"><button data-photo="${id}" aria-label="Открыть фото #${p.n}"><div class="frame">${pic(p,true)}</div></button>
   <div class="why"><b>Номинант ${i+1} из ${NOMINEES.length} · фото #${pad(p.n)}</b> · ${p.date?`<a href="#" data-date="${p.date}">${fmt(p.date)}</a>`:fmt(p.date)} · ${esc(p.meet)}<br>${esc(why)}<br><span class="mut" style="font-size:14px">В кадре: ${plinks(p)}</span></div>
-  <div class="vrow"><div class="vb"><i data-bar="${id}"></i></div><span data-cnt="${id}"></span><button class="vbtn" data-vote="${id}">Голосую!</button></div></div>`}).join('');
+  <div class="vrow"><div class="vb"><i data-bar="${id}"></i></div><span data-cnt="${id}"></span><button class="vbtn" data-vote="${id}">Голосую!</button></div><div class="vmsg" data-msg="${id}" role="status"></div></div>`}).join('');
 function renderVotes(){
   const my=store.get('pg_vote',null),tot=NOMINEES.reduce((a,[id])=>a+(votes[id]||0),0);
   $('#vc').textContent=`голосов: ${tot}`;
@@ -354,7 +356,16 @@ function renderVotes(){
   $('#res').innerHTML=NOMINEES.map(([id],i)=>[id,i,votes[id]||0]).sort((a,b)=>b[2]-a[2]).map(([id,i,v])=>`<tr class="${my==id?'my':''}"><td><a href="#" data-vgo="${i}">Фото #${pad(byId[id].n)}</a></td><td><div class="vb"><i style="width:${tot?v/tot*100:0}%"></i></div></td><td>${v} гол.</td></tr>`).join('');
 }
 async function loadVotes(){if(!NOMINEES.length)return;try{votes=await DB.votes();$('#verr').textContent=''}catch(e){$('#verr').textContent='Не удалось загрузить голоса. Обнови страницу.'}renderVotes()}
-async function castVote(id){if(store.get('pg_vote',null)==id)return;try{await DB.vote(id);await loadVotes()}catch(e){$('#verr').textContent='Голос не отправился, попробуй ещё раз.'}}
+let voting=false;
+async function castVote(id){
+  const b=vsl.querySelector(`[data-vote="${id}"]`),m=vsl.querySelector(`[data-msg="${id}"]`);
+  if(voting)return;
+  if(store.get('pg_vote',null)==id){m.textContent='Ты уже голосуешь за это фото. Чтобы передумать, нажми «Голосую!» под другим.';return}
+  voting=true;b.disabled=true;b.textContent='Отправляю…';vsl.querySelectorAll('.vmsg').forEach(x=>x.textContent='');
+  try{await DB.vote(id);await loadVotes();m.textContent='Голос засчитан!'}
+  catch(e){m.textContent='Не получилось отправить: проверь интернет и нажми ещё раз.';renderVotes()}
+  voting=false;b.disabled=false;
+}
 const vgo=i=>{vidx=(i+NOMINEES.length)%NOMINEES.length;vsl.scrollTo({left:vidx*vsl.clientWidth})};
 vsl.addEventListener('scroll',()=>{vidx=Math.round(vsl.scrollLeft/vsl.clientWidth)},{passive:true});
 $('#vprv').addEventListener('click',e=>{e.preventDefault();vgo(vidx-1)});
