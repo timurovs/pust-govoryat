@@ -304,7 +304,9 @@ const DB={
     if(LIVE){const {F,db}=await FS();const ref=F.doc(db,'meta','counter');if(first)await F.setDoc(ref,{n:F.increment(1)},{merge:true});const s=await F.getDoc(ref);return s.exists()?s.data().n:0}
     let v=store.get('pg_visits',0);if(first)store.set('pg_visits',++v);return 427+v}
 };
-const when=c=>{const d=new Date(c.created_at);return `${pad(d.getDate())}.${pad(d.getMonth()+1)}.${d.getFullYear()} ${pad(d.getHours())}:${pad(d.getMinutes())}`};
+/* время комментов всегда по Нидерландам (Europe/Amsterdam), где бы ни был читатель */
+const TZF=new Intl.DateTimeFormat('ru-RU',{timeZone:'Europe/Amsterdam',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+const when=c=>{const p=TZF.formatToParts(new Date(c.created_at)),g=t=>(p.find(x=>x.type==t)||{}).value;return `${g('day')}.${g('month')}.${g('year')} ${g('hour')}:${g('minute')}`};
 
 /* ====== ЛЕВАЯ КОЛОНКА ====== */
 const cnt=PEOPLE.map(x=>[x,ofPerson(x).length]).sort((a,b)=>b[1]-a[1]);
