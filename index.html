@@ -103,6 +103,7 @@ img.ph{object-fit:cover;border:0;display:block;background:#1a1a1a}img.ph.big{obj
 .snav{text-align:center;margin:12px 0 6px;font-weight:bold;font-size:16px;color:#888}.snav a{margin:0 14px}
 .meta{border-top:1px solid #eee;padding-top:10px;line-height:1.9}
 .meta b{display:inline-block;min-width:105px}
+#when:not([href]){color:inherit;text-decoration:none;cursor:default}
 .chip{display:inline-block;margin-right:8px}
 .hint{color:#888;font-size:13px;margin:4px 0 0}
 </style>
@@ -112,7 +113,7 @@ img.ph{object-fit:cover;border:0;display:block;background:#1a1a1a}img.ph.big{obj
   <div class="snav"><a href="#" id="prv">&lt;&lt; Назад</a>|<a href="#" id="nxt">Вперёд &gt;&gt;</a></div>
   <div class="meta">
     <div><b>Кто в кадре:</b> <span id="who"></span></div>
-    <div><b>Когда:</b> <a href="#" id="when"></a> <span class="mut" style="font-size:13px">(жми — откроется календарик)</span></div>
+    <div><b>Когда:</b> <a href="#" id="when"></a> <span class="mut" id="whenHint" style="font-size:13px">(жми — откроется календарик)</span></div>
     <div><b>Где:</b> <span id="where"></span></div>
   </div>
   <p class="hint">Нажми на фото — откроется на весь экран, там можно приблизить (колёсико, двойной клик или кнопки + / −).</p>
@@ -327,7 +328,7 @@ function showMeta(){
   const p=list[idx];if(!p)return;
   $('#sc').textContent=`фото ${idx+1} из ${list.length}`;
   $('#who').innerHTML=plinks(p);
-  $('#when').textContent=fmt(p.date);if(p.date)$('#when').dataset.date=p.date;else $('#when').removeAttribute('data-date');
+  $('#when').textContent=fmt(p.date);if(p.date){$('#when').dataset.date=p.date;$('#when').setAttribute('href','#')}else{$('#when').removeAttribute('data-date');$('#when').removeAttribute('href')}$('#whenHint').hidden=!p.date;
   $('#where').textContent=[p.meet,p.place].filter(Boolean).join(' — ');
 }
 const go=i=>{idx=(i+list.length)%list.length;sl.scrollTo({left:idx*sl.clientWidth});showMeta()};
