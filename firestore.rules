@@ -28,6 +28,15 @@ service cloud.firestore {
       allow delete: if false;
     }
 
+    // «сейчас на сайте»: каждый браузер раз в минуту обновляет своё время
+    match /presence/{visitor} {
+      allow read: if true;
+      allow create, update: if visitor.size() <= 64
+        && request.resource.data.keys().hasOnly(['t'])
+        && request.resource.data.t == request.time;
+      allow delete: if false;
+    }
+
     // счётчик посещений: можно только прибавить 1
     match /meta/counter {
       allow read: if true;

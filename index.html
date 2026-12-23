@@ -45,7 +45,7 @@ img.ph{object-fit:cover;border:0;display:block;background:#1a1a1a}img.ph.big{obj
   <a class="logo" href="#">Пусть <b>говорят</b></a>
   <nav><a href="#slider">Главная</a>|<a href="#vote">Лучшее фото</a>|<a href="#calendar">Календарь</a>|<a href="#comments">Комменты</a></nav>
 </header>
-<div class="bar"><span>Добро пожаловать, <b>Гость</b>! Это наши итоги за <b>2026</b> год.</span><span>Сейчас на сайте: <b id="online">5</b> чел.</span></div>
+<div class="bar"><span>Добро пожаловать, <b>Гость</b>! Это наши итоги за <b>2026</b> год.</span><span>Сейчас на сайте: <b id="online">1</b> чел.</span></div>
 
 <div class="cols">
 <!-- ЛЕВАЯ КОЛОНКА -->
@@ -477,8 +477,18 @@ addEventListener('resize',()=>{for(const [el,i] of [[sl,idx],[vsl,vidx]]){el.sty
 
 /* ====== Счётчик посещений ====== */
 DB.hit().then(n=>$('#cnt').textContent=String(n).padStart(6,'0')).catch(()=>{});
-$('#mode').textContent=LIVE?'':'демо-режим: голоса, посты и комменты пока видны только в твоём браузере';
-$('#online').textContent=3+Math.floor(Math.random()*5); // декоративно
+/* кто сейчас на сайте: каждый открытый сайт раз в минуту отмечается в базе, считаем отметки за последние 2 минуты */
+async function presence(){
+  if(!LIVE){$('#mode').textContent=LIVE?'':'демо-режим: голоса, посты и комменты пока видны только в твоём браузере';
+$('#online').textContent='1';return}
+  try{const {F,db}=await FS();await F.setDoc(F.doc(db,'presence',voter),{t:F.serverTimestamp()});
+    const s=await F.getCountFromServer(F.query(F.collection(db,'presence'),F.where('t','>',F.Timestamp.fromMillis(Date.now()-120000))));
+    $('#mode').textContent=LIVE?'':'демо-режим: голоса, посты и комменты пока видны только в твоём браузере';
+$('#online').textContent=Math.max(1,s.data().count)}catch(e){$('#mode').textContent=LIVE?'':'демо-режим: голоса, посты и комменты пока видны только в твоём браузере';
+$('#online').textContent='1'}
+}
+presence();setInterval(()=>{if(!document.hidden)presence()},60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)presence()});
 
 renderSlider();loadVotes();load('comments');
 }
