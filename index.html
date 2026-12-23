@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noimageindex, noarchive">
+<title>Пусть говорят — итоги 2026</title>
+<meta name="claude:search" content="Ретро-сайт фотогалереи компании друзей «Пусть говорят» в стиле интернета начала 2000-х: коричневый клетчатый фон, бирюзовая шапка, оранжевые заголовки блоков. Главный слайдер с увеличением и приближением фото, поиск фото по дате через мини-календарь и по людям, второй слайдер с голосованием за лучшее фото года, календарь встреч, общий блог и гостевые комментарии внизу, счётчик посещений. Похоже на старые профили Myspace и новостные сайты с комментами.">
+<style>
+:root{color-scheme:light;--teal:#2e8b8b;--org:#e8760a;--cream:#fff8e6;--line:#111;--link:#1a3fd0;--pe:#fde3c8;--mi:#d7eeee;--stamp:#ff8a00}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:15px/1.55 Arial,Helvetica,sans-serif;color:#222;background:#552f15 conic-gradient(#4b2911 25%,#61381a 0 50%,#4b2911 0 75%,#61381a 0) 0 0/26px 26px;overflow-x:clip}
+a{color:var(--link)}a:hover{color:#c0392b}
+button{font:inherit;cursor:pointer;color:#222}
+input,textarea,select{color:#222;background-color:#fff;caret-color:#222;-webkit-text-fill-color:#222}::placeholder{color:#888;-webkit-text-fill-color:#888;opacity:1}
+:focus-visible{outline:3px solid #ffd23c;outline-offset:2px}
+.wrap{max-width:1170px;margin:20px auto 30px;padding:0 12px}
+.box{background:#fff;border:2px solid var(--line);margin-bottom:18px}
+.box>h2{margin:0;background:var(--org);color:#fff;font-size:16px;padding:6px 12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.box>h2.t{background:var(--teal)}.box>h2 span:last-child{font-weight:normal}
+.in{padding:12px 14px}.mut{color:#666}
+.ph{position:relative;display:grid;place-items:center;aspect-ratio:4/3;width:100%;color:#555;font-size:14px;border:1px solid #d9a066;background:var(--pe)}
+.ph.mi{background:var(--mi);border-color:#7fbcbc;color:#2b5d5d}
+img.ph{object-fit:cover;border:0;display:block;background:#1a1a1a}img.ph.big{object-fit:contain}video.ph{background:#000!important;border:0}.pw{position:relative;display:block}.play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:#000b;color:#fff;display:grid;place-items:center;font-size:28px;border:2px solid #fff}
+.ph i{position:absolute;right:5%;bottom:4%;font:bold 1em/1 "Courier New",monospace;font-style:normal;color:var(--stamp);text-shadow:0 0 3px #ff4d00aa}
+.ph.big{font-size:22px}.ph.big i{font-size:26px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.top{background:var(--teal);border:2px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 14px}
+.logo{font-size:27px;color:#fff;text-decoration:none;text-shadow:2px 2px 0 #1b4f4f;letter-spacing:-.5px}.logo b{color:#f5d23c;font-weight:normal}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 10px;color:#cfe;font-size:15px}.top nav a{color:#fff;font-weight:bold}
+.bar{background:var(--cream);border:2px solid var(--line);border-top:0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;padding:6px 14px;color:#444;margin-bottom:18px}
+.cols{display:grid;grid-template-columns:minmax(0,425px) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}.right{order:-1}}
+</style>
+<header class="top">
+  <a class="logo" href="#">Пусть <b>говорят</b></a>
+  <nav><a href="#slider">Главная</a>|<a href="#vote">Лучшее фото</a>|<a href="#calendar">Календарь</a>|<a href="#comments">Комменты</a></nav>
+</header>
+<div class="bar"><span>Добро пожаловать, <b>Гость</b>! Это наши итоги за <b>2026</b> год.</span><span>Сейчас на сайте: <b id="online">5</b> чел.</span></div>
+
+<div class="cols">
+<!-- ЛЕВАЯ КОЛОНКА -->
+<aside class="left">
+
+
+<style>
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btns button{background:var(--cream);border:1px solid #d9a066;color:var(--link);text-align:left;padding:9px 10px;font-size:15px}
+.btns button:hover{background:#ffefd0}
+</style>
+<section class="box"><h2>Найти фото</h2><div class="in btns">
+  <button data-date="2026-12-12">» По дате</button>
+  <button data-person="Имя 1">» По людям</button>
+  <button data-jump="vote">★ Лучшее фото</button>
+  <button data-jump="cform">✎ Написать коммент</button>
+</div></section>
+
+
+<style>
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th{background:var(--mi);text-align:left;width:40%;padding:8px 12px;vertical-align:top}
+.tbl td{padding:8px 12px;border-bottom:1px solid #e3e3e3}
+</style>
+<section class="box"><h2 class="t">Цифры года</h2>
+  <table class="tbl" id="numbers"></table>
+</section>
+
+<style>
+.ppl{list-style:none;margin:0;padding:0}
+.ppl li{display:flex;justify-content:space-between;padding:7px 14px;border-bottom:1px solid #eee}
+.ppl li:nth-child(odd){background:#fdfaf2}
+</style>
+<section class="box"><h2 class="t"><span>Кто с нами</span><span id="pplN"></span></h2>
+  <ul class="ppl" id="ppl"></ul>
+</section>
+
+</aside>
+
+<!-- ПРАВАЯ КОЛОНКА -->
+<main class="right">
+
+<section class="box"><div class="in">
+  <b style="font-size:19px">Галерея / Итоги 2026</b><br>
+  Не знаю, насколько это всё релевантно, но мне лично в кайф записывать и запоминать классные моменты из жизни. Надеюсь, этот сайтик послужит не только мне, но и вам напоминанием о том, как классно мы провели этот год. Всем респект и с Новым годом!
+</div></section>
+
+<style>
+.fbar{background:var(--cream);border:1px dashed #d9a066;padding:6px 10px;margin-bottom:10px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.fbar[hidden]{display:none}
+.sl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.sl::-webkit-scrollbar{display:none}
+.sl>button{flex:0 0 100%;scroll-snap-align:start;padding:0 8px 8px 0;border:0;background:none;cursor:zoom-in}
+.frame{border:2px solid var(--line);padding:6px;background:#fff;box-shadow:6px 6px 0 #c9a46a}
+.snav{text-align:center;margin:12px 0 6px;font-weight:bold;font-size:16px;color:#888}.snav a{margin:0 14px}
+.meta{border-top:1px solid #eee;padding-top:10px;line-height:1.9}
+.meta b{display:inline-block;min-width:105px}
+.chip{display:inline-block;margin-right:8px}
+.hint{color:#888;font-size:13px;margin:4px 0 0}
+</style>
+<section class="box" id="slider"><h2 class="t"><span>Слайдер: весь наш 2026</span><span id="sc"></span></h2><div class="in">
+  <div class="fbar" id="fbar" hidden></div>
+  <div class="sl" id="sl" tabindex="0" aria-label="Слайдер фото"></div>
+  <div class="snav"><a href="#" id="prv">&lt;&lt; Назад</a>|<a href="#" id="nxt">Вперёд &gt;&gt;</a></div>
+  <div class="meta">
+    <div><b>Кто в кадре:</b> <span id="who"></span></div>
+    <div><b>Когда:</b> <a href="#" id="when"></a> <span class="mut" style="font-size:13px">(жми — откроется календарик)</span></div>
+    <div><b>Где:</b> <span id="where"></span></div>
+  </div>
+  <p class="hint">Нажми на фото — откроется на весь экран, там можно приблизить (колёсико, двойной клик или кнопки + / −).</p>
+</div></section>
+
+<style>
+.vs{flex:0 0 100%;scroll-snap-align:start;padding:0 8px 8px 0}
+.vs>button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.why{background:var(--cream);border:1px solid #d9a066;padding:10px 12px;margin-top:14px}
+.why b{color:var(--org)}
+.vrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.vb{flex:1;min-width:140px;height:16px;background:#eee;border:1px solid #bbb}.vb i{display:block;height:100%;background:var(--teal)}
+.vbtn{background:var(--cream);border:2px outset #e2c28f;padding:8px 18px;font-weight:bold;color:#333}
+.vbtn.my{background:var(--org);color:#fff;border-style:inset}
+.res{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.res td{padding:5px 6px;border-top:1px solid #eee}.res td:nth-child(2){width:50%}
+.res tr.my{background:#fff1de;font-weight:bold}
+</style>
+<section class="box" id="vote"><h2><span>Лучшее фото 2026 — голосуй!</span><span id="vc"></span></h2><div class="in">
+  <p style="margin-top:0">Листай номинантов и голосуй за одно фото. Передумал — нажми на другое, голос перенесётся.</p>
+  <div class="sl" id="vsl" tabindex="0" aria-label="Номинанты"></div>
+  <div class="snav"><a href="#" id="vprv">&lt;&lt; Назад</a>|<a href="#" id="vnxt">Вперёд &gt;&gt;</a></div>
+  <b>Итоги голосования:</b>
+  <table class="res" id="res"></table>
+  <div class="err" id="verr" role="alert"></div>
+</div></section>
+
+<style>
+.calw{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:560px){.calw{grid-template-columns:minmax(0,1fr)}}
+.mstrip{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px}
+.mstrip button{background:#fff;border:1px solid #ccc;padding:3px 7px;font-size:13px;min-height:32px}
+.mstrip button.has{border-color:var(--org);color:var(--org);font-weight:bold}
+.mstrip button.cur{background:var(--teal);color:#fff;border-color:#000}
+.mlist{list-style:none;margin:0;padding:0;font-size:14px}.mlist li{padding:6px 0;border-bottom:1px dashed #e3c9a0}
+.mlist b{color:var(--org)}
+.cal{width:100%;border-collapse:collapse;font-size:12px;text-align:center}
+.cal th{color:#888;font-weight:normal}
+.cal td{padding:2px 0;color:#999}
+.cal td.has a{display:block;background:var(--org);color:#fff;font-weight:bold;text-decoration:none}
+.cal td.on a{background:var(--teal);outline:2px solid var(--line)}
+.legend{font-size:13px;color:#666;margin-top:10px}.legend i{display:inline-block;width:12px;height:12px;background:var(--org);vertical-align:-1px}
+</style>
+<section class="box" id="calendar"><h2><span>Календарь встреч 2026</span><span id="mN"></span></h2><div class="in">
+  <div class="mstrip" id="mstrip"></div>
+  <div class="calw"><div><div class="mnav" style="margin-bottom:4px"><button id="cPrev" aria-label="Предыдущий месяц">‹</button><span id="cTitle"></span><button id="cNext" aria-label="Следующий месяц">›</button></div><div id="cGrid"></div></div><ul class="mlist" id="mlist"></ul></div>
+  <div class="legend"><i></i> — в этот день есть фотки, жми на число</div>
+</div></section>
+
+
+<style>
+.cm{display:grid;grid-template-columns:140px minmax(0,1fr);border-top:1px solid #e8c9a0}
+.cm .a{background:#fdf3e1;text-align:center;padding:12px 6px}
+.ava{width:68px;height:68px;margin:6px auto 0;background:var(--org);border:1px solid var(--line);color:#fff;display:grid;place-items:center;font-size:26px}
+.cm .b{padding:12px 14px;overflow-wrap:anywhere;white-space:pre-wrap}
+.cform{background:var(--cream);border-top:1px solid #e8c9a0;padding:12px 14px}
+.cform label{font-weight:bold;display:block;margin-bottom:4px}
+.cform input,.cform textarea{width:100%;font:16px Arial,sans-serif;border:2px inset #ccc;padding:8px;background:#fff;margin-bottom:10px}
+.cform .r{display:flex;gap:10px;align-items:stretch}.cform textarea{flex:1;min-height:62px;margin:0}
+.cform button{background:#eee;border:2px outset #ddd;font-weight:bold;font-size:16px;padding:0 20px}
+.att{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cform .att button#attBtn{padding:8px 12px;font-size:15px}
+.achip{position:relative;width:72px}.achip img{width:72px;height:54px;object-fit:cover;display:block;border:1px solid #999}
+.achip button{position:absolute;top:-8px;right:-8px;width:26px;height:26px;padding:0!important;border-radius:50%;background:#c0392b!important;color:#fff!important;border:1px solid #000!important;font-size:14px!important}
+.cph{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.cph button{padding:0;border:2px solid var(--line);background:none;cursor:zoom-in;width:110px}.cph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:6px;margin-top:8px}.pick button{padding:0;border:3px solid transparent;background:none;position:relative}.pick button.on{border-color:var(--org)}.pick button.on::after{content:'✓';position:absolute;right:2px;top:2px;background:var(--org);color:#fff;width:22px;height:22px;display:grid;place-items:center;font-weight:bold}.pick img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.err{color:#c0392b;font-size:14px;margin-top:6px}.hp{position:absolute;left:-9999px}
+@media(max-width:560px){.cm{grid-template-columns:90px minmax(0,1fr)}.cform .r{flex-direction:column}.cform button{padding:10px}}
+</style>
+<section class="box" id="comments"><h2><span>Комменты</span></h2>
+  <div class="in" style="padding-block:8px">Показано <span id="cN">0</span></div>
+  <div id="clist"></div>
+  <form class="cform" id="cform">
+    <label for="cname">Твоё имя:</label>
+    <input id="cname" maxlength="40" placeholder="как тебя подписать" autocomplete="nickname">
+    <label for="ctext">Твой коммент:</label>
+    <div class="r"><textarea id="ctext" maxlength="1000"></textarea><button type="submit">Отправить</button></div>
+    <div class="att"><button type="button" id="attBtn">📎 Прикрепить фото</button><span id="attList"></span></div>
+    <input class="hp" id="chp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="err" id="cerr" role="alert"></div>
+  </form>
+</section>
+
+</main>
+</div>
+
+<style>
+.foot{text-align:center;color:#f3e3cc;font-size:14px}
+.badges{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.badges span{border:2px solid #fff;width:124px;height:44px;display:grid;place-items:center;font:bold 12px/1.15 Arial,sans-serif;text-align:center}
+.b1{background:var(--teal);color:#fff}.b2{background:#000;color:var(--stamp);font-family:"Courier New",monospace!important;font-size:16px!important;letter-spacing:1px}.b3{background:#fff;color:#000}
+</style>
+<footer class="foot">
+  <div class="badges"><span class="b1">СНЯТО НА<br>МЫЛЬНИЦУ</span><span class="b2" id="cnt" title="посещений">000000</span><span class="b3">СДЕЛАНО<br>В БЛОКНОТЕ</span></div>
+  © 2026 Пусть говорят · Фото только для своих<br><small id="mode"></small>
+</footer>
+</div>
+
+<!-- ПОПАП (календарик / люди) -->
+<style>
+.ov{position:fixed;inset:0;background:#000a;display:grid;place-items:center;padding:12px;z-index:30}
+.ov[hidden]{display:none}
+.pop{width:min(520px,100%);max-height:90vh;overflow:auto;margin:0}
+.pop h2 button{background:none;border:0;color:#fff;font-weight:bold;font-size:15px}
+.mnav{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-weight:bold}
+.mnav button,.apply{background:var(--cream);border:2px outset #e2c28f;padding:4px 12px;font-weight:bold}
+.pop .cal{font-size:15px}.pop .cal td{padding:4px 0}
+.th{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px;margin:10px 0}
+.th button{padding:0;border:0;background:none;font-size:12px;color:#555;text-align:left}
+.pchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.pchips button{background:#fff;border:1px solid #7fbcbc;padding:4px 8px;color:var(--link)}
+.pchips button.cur{background:var(--teal);color:#fff;border-color:var(--line)}
+.apply{display:block;width:100%;padding:8px;margin-top:4px}
+</style>
+<div class="ov" id="ov" hidden><section class="box pop" role="dialog" aria-modal="true"><h2 class="t"><span id="popT"></span><button id="popX" aria-label="Закрыть">[x]</button></h2><div class="in" id="popB"></div></section></div>
+
+<!-- ЛАЙТБОКС -->
+<style>
+#lb{position:fixed;inset:0;background:#120a04f2;z-index:20;display:flex;flex-direction:column}
+#lb[hidden]{display:none}
+.lbbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 12px;background:var(--teal);border-bottom:2px solid #000;color:#fff;font-weight:bold}
+.lbbar button{background:var(--cream);border:2px outset #e2c28f;min-width:44px;height:36px;font-weight:bold;margin-left:4px}
+#stage{flex:1;overflow:hidden;display:grid;place-items:center;touch-action:none;cursor:grab;position:relative}
+#lbimg{width:min(92vw,calc((100vh - 170px)*4/3),1100px);}#lbimg .ph{max-height:calc(100vh - 170px);transform-origin:center;will-change:transform}
+#lbimg .ph,#lbimg img{border:6px solid #fff;user-select:none;-webkit-user-drag:none}
+.lbn{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:70px;background:#000a;color:#fff;border:2px solid #fff;font-size:30px;z-index:2}
+#lbp{left:10px}#lbn{right:10px}
+.lbcap{background:var(--cream);border-top:2px solid #000;padding:8px 14px;line-height:1.8}
+</style>
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="Просмотр фото">
+  <div class="lbbar"><span id="lbc"></span><span><button id="zo" aria-label="Отдалить">−</button><button id="z1">1:1</button><button id="zi" aria-label="Приблизить">+</button><button id="lbcm">💬 В коммент</button><button id="lbx">✕ Закрыть</button></span></div>
+  <div id="stage"><div id="lbimg"></div><button class="lbn" id="lbp" aria-label="Предыдущее">‹</button><button class="lbn" id="lbn" aria-label="Следующее">›</button></div>
+  <div class="lbcap" id="lbcap"></div>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const fmt=d=>d?d.split('-').reverse().join('.'):'дата неизвестна';
+const MON=['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* ====== НАСТРОЙКА СЕРВЕРА ======
+   Пока url пустой — сайт в демо-режиме: голоса, посты и комменты видны только в твоём браузере.
+   Вставь сюда Project URL и anon public key из Supabase (Settings → API) — и всё станет общим. */
+const SUPABASE={url:'',key:''};
+
+/* ====== ДАННЫЕ (заменить на настоящие) ====== */
+const DATA={"names": ["Дава", "Илья", "Миша Стомин", "Миша Реуцкий", "Аврора", "Лиза", "Тимурыч", "Русланыч", "Онурыч", "Аня", "Соня", "София", "Ксюша", "Кирилл", "Мария", "Яся", "Снежана", "Матвей", "Арсений", "Тенгиз", "Петя", "Колян (Kolyan)", "Егор", "Суад"], "meets": [{"date": "2026-12-12", "id": "m01", "o": 0, "place": "Food Plaza", "title": "Финал"}, {"date": "2026-10-19", "id": "m02", "o": 1, "place": "Баня", "title": "Баня"}, {"date": "2026-10-27", "id": "m03", "o": 2, "place": "Xior", "title": "Мафия (Фотограф: Онур)"}, {"date": "2026-10-30", "id": "m04", "o": 3, "place": "Xior", "title": "Xэллоуин"}, {"date": "2026-11-12", "id": "m05", "o": 4, "place": "Xior", "title": "Миша Стомин с ДР"}, {"date": "2026-10-07", "id": "m06", "o": 5, "place": "Кампус", "title": "Одна из первых Мафий (ДР Ильи)"}, {"date": "2026-12-03", "id": "m07", "o": 6, "place": "Кампус", "title": "Introduction to Business (Тако Реус +rep)"}, {"date": "2026-11-14", "id": "m08", "o": 7, "place": "Дом Миши", "title": "Покер и шахматы"}, {"date": "", "id": "m09", "o": 8, "place": "Кампус", "title": "В преддверии Рождества"}, {"date": "2026-12-19", "id": "m12", "o": 11, "place": "Xior", "title": "Миша ДР"}, {"date": "", "id": "m14", "o": 13, "place": "Кампус и не только", "title": "Разное"}, {"date": "2026-09-29", "id": "m15", "o": 14, "place": "Кампус", "title": "Первая Мафия"}, {"date": "2026-11-27", "id": "m16", "o": 15, "place": "Xior", "title": "Последняя Мафия в 2026"}], "photos": [{"id": "p001", "n": 1, "m": "m14", "people": ["Миша Реуцкий"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p002", "n": 2, "m": "m01", "people": ["Дава", "Илья", "Миша Стомин", "Миша Реуцкий", "Аврора", "Тимурыч", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p003", "n": 3, "m": "m01", "people": ["Дава", "Илья", "Миша Стомин", "Миша Реуцкий", "Аврора", "Тимурыч", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p004", "n": 4, "m": "m01", "people": ["Дава", "Илья", "Миша Стомин", "Миша Реуцкий", "Аврора", "Тимурыч", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p005", "n": 5, "m": "m14", "people": ["Миша Стомин"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p006", "n": 6, "m": "m05", "people": ["Соня", "Илья", "Миша Реуцкий", "Тимурыч", "Русланыч", "Онурыч", "Кирилл", "Дава", "Миша Стомин", "Колян (Kolyan)"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p007", "n": 7, "m": "m09", "people": ["Тимурыч", "Русланыч", "Миша Реуцкий"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p008", "n": 8, "m": "m08", "people": ["Колян (Kolyan)"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p009", "n": 9, "m": "m07", "people": ["Кирилл", "Колян (Kolyan)", "Миша Стомин", "Миша Реуцкий", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p010", "n": 10, "m": "m06", "people": ["София", "Тимурыч", "Миша Реуцкий", "Онурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p011", "n": 11, "m": "m06", "people": ["Онурыч", "Тимурыч", "София"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p012", "n": 12, "m": "m05", "people": ["Миша Стомин", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p013", "n": 13, "m": "m05", "people": ["Миша Стомин", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p014", "n": 14, "m": "m07", "people": ["Кирилл", "Колян (Kolyan)", "Миша Стомин", "Миша Реуцкий", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p015", "n": 15, "m": "m06", "people": ["Соня", "Ксюша", "София", "Онурыч", "Русланыч", "Тимурыч", "Илья", "Миша Стомин", "Миша Реуцкий", "Аврора", "Лиза", "Петя", "Егор", "Аня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p016", "n": 16, "m": "m14", "people": ["Суад", "Миша Стомин", "Тимурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p017", "n": 17, "m": "m06", "people": ["Соня", "Ксюша", "София", "Онурыч", "Русланыч", "Тимурыч", "Илья", "Миша Стомин", "Миша Реуцкий", "Аврора", "Лиза", "Петя", "Егор", "Аня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p018", "n": 18, "m": "m06", "people": ["Тимурыч", "Илья", "Миша Стомин", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p019", "n": 19, "m": "m09", "people": ["Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p020", "n": 20, "m": "m08", "people": ["Колян (Kolyan)"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p021", "n": 21, "m": "m14", "people": ["Колян (Kolyan)"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p022", "n": 22, "m": "m07", "people": ["Кирилл", "Колян (Kolyan)", "Миша Стомин", "Миша Реуцкий", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p023", "n": 23, "m": "m06", "people": ["Соня", "Русланыч", "Миша Стомин", "Илья", "Аврора", "Петя", "Лиза"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p024", "n": 24, "m": "m06", "people": ["Илья", "Миша Стомин", "Аврора", "Лиза"], "date": "", "nom": true, "why": "лично мой фаворит", "video": false}, {"id": "p025", "n": 25, "m": "m05", "people": ["Миша Стомин", "Тимурыч", "Соня", "Дава"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p026", "n": 26, "m": "m06", "people": ["Онурыч", "Тимурыч", "София"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p027", "n": 27, "m": "m06", "people": ["Соня", "Ксюша", "София", "Онурыч", "Русланыч", "Тимурыч", "Илья", "Миша Стомин", "Миша Реуцкий", "Аврора", "Лиза", "Петя", "Егор", "Аня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p028", "n": 28, "m": "m14", "people": ["Илья", "Петя"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p029", "n": 29, "m": "m14", "people": ["Миша Стомин", "Миша Реуцкий", "Колян (Kolyan)"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p030", "n": 30, "m": "m14", "people": ["Миша Стомин", "Колян (Kolyan)"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p031", "n": 31, "m": "m14", "people": ["Колян (Kolyan)"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p032", "n": 32, "m": "m06", "people": ["Миша Реуцкий", "Онурыч", "Тимурыч", "София"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p033", "n": 33, "m": "m14", "people": ["Колян (Kolyan)", "Миша Реуцкий"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p034", "n": 34, "m": "m05", "people": ["Дава", "Тимурыч", "Миша Стомин", "Соня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p035", "n": 35, "m": "m05", "people": ["Дава", "Илья", "Миша Стомин", "Миша Реуцкий", "Соня", "Онурыч", "Русланыч", "Кирилл", "Тимурыч", "Колян (Kolyan)"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p036", "n": 36, "m": "m07", "people": ["Кирилл", "Колян (Kolyan)", "Миша Стомин", "Миша Реуцкий", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p037", "n": 37, "m": "m14", "people": ["Илья", "Миша Стомин", "Петя", "Русланыч", "Колян (Kolyan)"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p038", "n": 38, "m": "m05", "people": ["Тимурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p039", "n": 39, "m": "m06", "people": ["Илья", "Тимурыч", "Русланыч", "Онурыч", "Миша Стомин", "София", "Ксюша", "Соня", "Егор"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p040", "n": 40, "m": "m14", "people": ["Миша Стомин"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p041", "n": 41, "m": "m06", "people": ["Соня", "Ксюша", "София", "Онурыч", "Русланыч", "Тимурыч", "Илья", "Миша Стомин", "Миша Реуцкий", "Аврора", "Лиза", "Петя", "Егор", "Аня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p042", "n": 42, "m": "m06", "people": ["Миша Реуцкий", "Егор"], "date": "", "nom": true, "why": "эпичное фото", "video": false}, {"id": "p043", "n": 43, "m": "m05", "people": ["Тимурыч", "Миша Стомин", "Дава"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p044", "n": 44, "m": "m08", "people": ["Колян (Kolyan)", "Миша Стомин"], "date": "", "nom": true, "why": "тяжело...", "video": false}, {"id": "p045", "n": 45, "m": "m14", "people": ["Миша Реуцкий", "Тимурыч", "Онурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p046", "n": 46, "m": "m12", "people": ["Русланыч", "Миша Реуцкий", "Матвей"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p047", "n": 47, "m": "m09", "people": ["Тимурыч", "Русланыч", "Миша Реуцкий"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p048", "n": 48, "m": "m12", "people": ["Русланыч", "Миша Реуцкий", "Матвей"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p049", "n": 49, "m": "m12", "people": ["Илья", "Кирилл"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p050", "n": 50, "m": "m14", "people": ["Колян (Kolyan)"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p051", "n": 51, "m": "m14", "people": [], "date": "", "nom": false, "why": "", "video": false}, {"id": "p052", "n": 52, "m": "m14", "people": [], "date": "", "nom": false, "why": "", "video": false}, {"id": "p053", "n": 53, "m": "m14", "people": [], "date": "", "nom": false, "why": "", "video": false}, {"id": "p054", "n": 54, "m": "m14", "people": [], "date": "", "nom": false, "why": "", "video": false}, {"id": "p055", "n": 55, "m": "m03", "people": ["Лиза", "Аврора"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p056", "n": 56, "m": "m04", "people": ["Миша Реуцкий", "Онурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p057", "n": 57, "m": "m03", "people": ["Соня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p058", "n": 58, "m": "m04", "people": ["Соня", "Русланыч", "Матвей"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p059", "n": 59, "m": "m03", "people": ["Лиза", "Аврора"], "date": "", "nom": true, "why": "не могу не выставить это прекрасное фото в номинанты, сорян ) ))", "video": false}, {"id": "p060", "n": 60, "m": "m03", "people": ["Лиза", "Аврора"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p061", "n": 61, "m": "m04", "people": ["Арсений", "Русланыч", "Аврора", "Соня", "Миша Реуцкий", "Онурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p062", "n": 62, "m": "m04", "people": ["Дава", "Миша Реуцкий", "Матвей", "Тимурыч", "Аврора", "Онурыч", "Кирилл", "Соня", "Тенгиз"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p063", "n": 63, "m": "m04", "people": ["Соня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p064", "n": 64, "m": "m04", "people": ["Миша Реуцкий", "Аврора", "Дава", "Тенгиз", "Тимурыч", "Онурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p065", "n": 65, "m": "m04", "people": ["Миша Реуцкий", "Онурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p066", "n": 66, "m": "m04", "people": ["Дава", "Миша Реуцкий", "Матвей", "Тимурыч", "Аврора", "Онурыч", "Кирилл", "Соня", "Тенгиз"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p067", "n": 67, "m": "m04", "people": ["Миша Реуцкий", "Матвей", "Тенгиз", "Дава", "Аврора", "Соня", "Онурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p068", "n": 68, "m": "m04", "people": ["Тимурыч", "Аврора", "Онурыч", "Соня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p069", "n": 69, "m": "m04", "people": ["Дава", "Миша Реуцкий", "Матвей", "Тимурыч", "Аврора", "Онурыч", "Кирилл", "Соня", "Тенгиз"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p070", "n": 70, "m": "m04", "people": ["Онурыч", "Миша Реуцкий", "Соня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p071", "n": 71, "m": "m04", "people": ["Онурыч", "Соня", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p072", "n": 72, "m": "m04", "people": ["Аврора", "Соня", "Онурыч", "Миша Реуцкий", "Русланыч", "Арсений"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p073", "n": 73, "m": "m04", "people": ["Дава", "Миша Реуцкий", "Матвей", "Тимурыч", "Аврора", "Онурыч", "Кирилл", "Соня", "Тенгиз"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p074", "n": 74, "m": "m03", "people": ["Аврора", "Тимурыч", "Миша Реуцкий"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p075", "n": 75, "m": "m03", "people": ["Тимурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p076", "n": 76, "m": "m03", "people": ["Соня", "Аврора", "Лиза"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p077", "n": 77, "m": "m03", "people": ["Онурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p078", "n": 78, "m": "m03", "people": ["Лиза", "Соня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p079", "n": 79, "m": "m03", "people": ["Аня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p080", "n": 80, "m": "m03", "people": ["Кирилл", "Лиза", "Соня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p081", "n": 81, "m": "m03", "people": ["Тимурыч", "Онурыч", "Кирилл"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p082", "n": 82, "m": "m03", "people": ["Тимурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p083", "n": 83, "m": "m03", "people": ["Кирилл"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p084", "n": 84, "m": "m03", "people": ["Русланыч", "Миша Стомин"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p085", "n": 85, "m": "m03", "people": ["Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p086", "n": 86, "m": "m02", "people": ["Тимурыч", "Миша Стомин", "Кирилл"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p087", "n": 87, "m": "m02", "people": ["Кирилл", "Миша Реуцкий", "Тимурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p088", "n": 88, "m": "m03", "people": ["Соня", "Лиза", "Кирилл"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p089", "n": 89, "m": "m03", "people": ["Миша Стомин", "Миша Реуцкий", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p090", "n": 90, "m": "m03", "people": ["Соня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p091", "n": 91, "m": "m02", "people": ["Кирилл", "Миша Реуцкий", "Тимурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p092", "n": 92, "m": "m03", "people": ["Соня", "Лиза"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p093", "n": 93, "m": "m03", "people": ["Миша Стомин", "Русланыч", "Мария", "Яся", "Снежана", "Аня", "Соня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p094", "n": 94, "m": "m02", "people": ["Кирилл", "Миша Реуцкий", "Тимурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p095", "n": 95, "m": "m02", "people": ["Кирилл", "Миша Реуцкий", "Тимурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p096", "n": 96, "m": "m02", "people": ["Кирилл", "Миша Реуцкий", "Тимурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p097", "n": 97, "m": "m03", "people": ["Аня", "Мария", "Яся", "Снежана"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p098", "n": 98, "m": "m02", "people": ["Тимурыч", "Миша Стомин", "Кирилл"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p099", "n": 99, "m": "m03", "people": ["Тимурыч", "Онурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p100", "n": 100, "m": "m02", "people": ["Кирилл", "Миша Реуцкий", "Тимурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p101", "n": 101, "m": "m03", "people": ["Миша Стомин", "Миша Реуцкий", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p102", "n": 102, "m": "m03", "people": ["Тимурыч", "Онурыч"], "date": "", "nom": true, "why": "какой же Онур милашка тут, я того, всё", "video": false}, {"id": "p103", "n": 103, "m": "m03", "people": ["Кирилл", "Миша Стомин", "Миша Реуцкий", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p104", "n": 104, "m": "m03", "people": ["Тимурыч", "Русланыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p105", "n": 105, "m": "m14", "people": ["Миша Реуцкий"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p106", "n": 106, "m": "m14", "people": ["Миша Реуцкий"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p107", "n": 107, "m": "m15", "people": ["Илья", "Миша Реуцкий", "Миша Стомин", "Аня", "Тимурыч", "Онурыч", "Русланыч", "Соня"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p108", "n": 108, "m": "m14", "people": ["Миша Реуцкий", "Онурыч"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p109", "n": 109, "m": "m02", "people": ["Тимурыч", "Миша Реуцкий"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p110", "n": 110, "m": "m16", "people": ["Тимурыч", "Кирилл"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p111", "n": 111, "m": "m16", "people": ["Тимурыч", "Кирилл"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p112", "n": 112, "m": "m16", "people": ["Тимурыч", "Кирилл"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p113", "n": 113, "m": "m16", "people": ["Тимурыч", "Кирилл"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p114", "n": 114, "m": "m16", "people": ["Кирилл", "Тимурыч", "Аврора", "Ксюша"], "date": "", "nom": false, "why": "", "video": false}, {"id": "p115", "n": 115, "m": "m04", "people": ["Миша Реуцкий"], "date": "", "nom": false, "why": "", "video": true}, {"id": "p116", "n": 116, "m": "m04", "people": ["Миша Реуцкий", "Матвей"], "date": "", "nom": false, "why": "", "video": true}]};
+const PEOPLE=DATA.names;
+const MEETS=DATA.meets,meetById=Object.fromEntries(MEETS.map(m=>[m.id,m]));
+const PHOTOS=DATA.photos.map(p=>{const m=meetById[p.m]||{};return {...p,date:p.date||m.date||'',place:m.place||'',meet:m.title||''}}).sort((a,b)=>(a.date||'9')<(b.date||'9')?-1:(a.date||'9')>(b.date||'9')?1:a.n-b.n);
+const NOMINEES=PHOTOS.filter(p=>p.nom).map(p=>[p.id,p.why||'']);
+const DEMO_VOTES={};
+const DEMO_POSTS=[{name:'[Имя]',title:'[Заголовок первого поста]',text:'[Тут любой человек пишет пост: имя, заголовок по желанию и текст. Длинные посты сворачиваются под «читать дальше».]',created_at:'2026-12-12T20:15:00'}];
+const DEMO_COMMENTS=[{name:'[Имя]',text:'[первый коммент]',created_at:'2026-12-12T22:41:00'}];
+
+const byId=Object.fromEntries(PHOTOS.map(p=>[p.id,p]));
+const byDate={};PHOTOS.filter(p=>p.date).forEach(p=>(byDate[p.date]=byDate[p.date]||[]).push(p));
+const ofPerson=name=>PHOTOS.filter(p=>p.people.includes(name));
+const pic=(p,big)=>{const f=String(p.n).padStart(3,'0');return `<span class="pw"><img class="ph${big?' big':''}" src="${big?'photos':'thumbs'}/${f}.jpg" loading="lazy" alt="${p.video?'Видео':'Фото'} ${p.n}">${p.video?'<b class="play">▶</b>':''}</span>`};
+const plinks=p=>p.people.map(x=>`<a href="#" class="chip" data-person="${esc(x)}">${esc(x)}</a>`).join('');
+
+/* ====== ХРАНИЛИЩЕ: Supabase или демо (localStorage) ====== */
+const LIVE=!!SUPABASE.url;
+let voter=store.get('pg_voter','');if(!voter){voter=(crypto.randomUUID?crypto.randomUUID():Math.random().toString(36).slice(2)+Date.now());store.set('pg_voter',voter)}
+const sb=(path,body)=>fetch(SUPABASE.url.replace(/\/$/,'')+'/rest/v1/'+path,{method:body?'POST':'GET',body:body&&JSON.stringify(body),headers:{apikey:SUPABASE.key,Authorization:'Bearer '+SUPABASE.key,'Content-Type':'application/json'}}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(t=>t?JSON.parse(t):null);
+const DB={
+  async list(kind){if(LIVE)return sb(kind+(kind=='posts'?'?select=name,title,text,created_at':'?select=name,text,photos,created_at')+'&order=created_at.asc');return (kind=='posts'?DEMO_POSTS:DEMO_COMMENTS).concat(store.get('pg_'+kind,[]))},
+  async add(kind,row){if(LIVE)return sb(kind,row);const a=store.get('pg_'+kind,[]);a.push({...row,created_at:new Date().toISOString()});store.set('pg_'+kind,a)},
+  async votes(){if(LIVE){const r=await sb('vote_counts?select=photo_id,n');return Object.fromEntries(r.map(x=>[x.photo_id,x.n]))}const o={...DEMO_VOTES},m=store.get('pg_vote',null);if(m)o[m]=(o[m]||0)+1;return o},
+  async vote(id){if(LIVE)await sb('rpc/cast_vote',{p_voter:voter,p_photo:id});store.set('pg_vote',id)},
+  async hit(){let first=true;try{first=!sessionStorage.getItem('pg_seen');sessionStorage.setItem('pg_seen','1')}catch(e){}
+    if(LIVE)return sb('rpc/hit',{inc:first});let v=store.get('pg_visits',0);if(first)store.set('pg_visits',++v);return 427+v}
+};
+const when=c=>{const d=new Date(c.created_at);return `${pad(d.getDate())}.${pad(d.getMonth()+1)}.${d.getFullYear()} ${pad(d.getHours())}:${pad(d.getMinutes())}`};
+
+/* ====== ЛЕВАЯ КОЛОНКА ====== */
+const cnt=PEOPLE.map(x=>[x,ofPerson(x).length]).sort((a,b)=>b[1]-a[1]);
+const NV=PHOTOS.filter(p=>p.video).length;
+const top=(arr)=>{const c={};arr.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((a,b)=>b[1]-a[1])[0]||['—',0]};
+const bigM=top(PHOTOS.map(p=>p.meet)),favP=top(MEETS.map(m=>m.place).filter(Boolean));
+$('#numbers').innerHTML=[['Встреч',MEETS.length],['Фото / видео',`${PHOTOS.length-NV} / ${NV}`],['Чаще всех в кадре',`<a href="#" data-person="${esc(cnt[0][0])}">${esc(cnt[0][0])}</a> (${cnt[0][1]})`],['Любимое место',`${esc(favP[0])} (${favP[1]} встреч)`],['Самый снятый вечер',`${esc(bigM[0])} (${bigM[1]})`]].map(([a,b])=>`<tr><th>${a}</th><td>${b}</td></tr>`).join('');
+const lastD=PHOTOS.filter(p=>p.date).map(p=>p.date).sort().pop();document.querySelector('.btns [data-date]').dataset.date=lastD;document.querySelector('.btns [data-person]').dataset.person=cnt[0][0];
+$('#pplN').textContent=PEOPLE.length+' чел.';
+$('#ppl').innerHTML=PEOPLE.map(x=>`<li><a href="#" data-person="${esc(x)}">${esc(x)}</a><span class="mut">${ofPerson(x).length} фото</span></li>`).join('');
+
+
+/* ====== СЛАЙДЕР ====== */
+const sl=$('#sl');let filter=null,list=PHOTOS,idx=0;
+function renderSlider(){
+  list=!filter?PHOTOS:filter.type=='date'?(byDate[filter.val]||[]):ofPerson(filter.val);
+  sl.innerHTML=list.map(p=>`<button data-photo="${p.id}" aria-label="Открыть ${p.video?'видео':'фото'} #${p.n}"><div class="frame">${pic(p,true)}</div></button>`).join('');
+  const fb=$('#fbar');fb.hidden=!filter;
+  if(filter)fb.innerHTML=`<span>Фильтр: <b>${filter.type=='date'?fmt(filter.val):esc(filter.val)}</b> · ${list.length} фото</span><a href="#" id="freset">[сбросить, показать все]</a>`;
+  idx=0;sl.style.scrollBehavior='auto';sl.scrollLeft=0;sl.style.scrollBehavior='';showMeta();
+}
+function showMeta(){
+  const p=list[idx];if(!p)return;
+  $('#sc').textContent=`фото ${idx+1} из ${list.length}`;
+  $('#who').innerHTML=plinks(p);
+  $('#when').textContent=fmt(p.date);if(p.date)$('#when').dataset.date=p.date;else $('#when').removeAttribute('data-date');
+  $('#where').textContent=[p.meet,p.place].filter(Boolean).join(' — ');
+}
+const go=i=>{idx=(i+list.length)%list.length;sl.scrollTo({left:idx*sl.clientWidth});showMeta()};
+sl.addEventListener('scroll',()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);if(i!=idx&&list[i]){idx=i;showMeta()}},{passive:true});
+$('#prv').addEventListener('click',e=>{e.preventDefault();go(idx-1)});
+$('#nxt').addEventListener('click',e=>{e.preventDefault();go(idx+1)});
+sl.addEventListener('keydown',e=>{if(e.key=='ArrowLeft'){e.preventDefault();go(idx-1)}if(e.key=='ArrowRight'){e.preventDefault();go(idx+1)}});
+function setFilter(type,val){filter=type?{type,val}:null;closePop();closeLB();renderSlider();$('#slider').scrollIntoView({behavior:'smooth'})}
+function gotoPhoto(id){closePop();closeLB();if(!list.some(p=>p.id==id)){filter=null;renderSlider()}$('#slider').scrollIntoView({behavior:'smooth'});requestAnimationFrame(()=>go(list.findIndex(p=>p.id==id)))}
+
+/* ====== ГОЛОСОВАНИЕ: второй слайдер ====== */
+const vsl=$('#vsl');let vidx=0,votes={};
+if(!NOMINEES.length){$('#vsl').innerHTML='<p class="mut" style="padding:20px;text-align:center;border:1px dashed #d9a066">Номинанты скоро появятся — следи за обновлениями!</p>';document.querySelector('#vote .snav').hidden=true;document.querySelector('#vote .in>b').hidden=true;}
+vsl.innerHTML=NOMINEES.map(([id,why],i)=>{const p=byId[id];return `<div class="vs"><button data-photo="${id}" aria-label="Открыть фото #${p.n}"><div class="frame">${pic(p,true)}</div></button>
+  <div class="why"><b>Номинант ${i+1} из ${NOMINEES.length} · фото #${pad(p.n)}</b> · ${p.date?`<a href="#" data-date="${p.date}">${fmt(p.date)}</a>`:fmt(p.date)} · ${esc(p.meet)}<br>${esc(why)}<br><span class="mut" style="font-size:14px">В кадре: ${plinks(p)}</span></div>
+  <div class="vrow"><div class="vb"><i data-bar="${id}"></i></div><span data-cnt="${id}"></span><button class="vbtn" data-vote="${id}">Голосую!</button></div></div>`}).join('');
+function renderVotes(){
+  const my=store.get('pg_vote',null),tot=NOMINEES.reduce((a,[id])=>a+(votes[id]||0),0);
+  $('#vc').textContent=`голосов: ${tot}`;
+  NOMINEES.forEach(([id])=>{const v=votes[id]||0,pc=tot?Math.round(v/tot*100):0;
+    vsl.querySelector(`[data-bar="${id}"]`).style.width=pc+'%';vsl.querySelector(`[data-cnt="${id}"]`).textContent=`${pc}% · ${v} гол.`;
+    const b=vsl.querySelector(`[data-vote="${id}"]`);b.textContent=my==id?'✓ Твой голос':'Голосую!';b.classList.toggle('my',my==id)});
+  $('#res').innerHTML=NOMINEES.map(([id],i)=>[id,i,votes[id]||0]).sort((a,b)=>b[2]-a[2]).map(([id,i,v])=>`<tr class="${my==id?'my':''}"><td><a href="#" data-vgo="${i}">Фото #${pad(byId[id].n)}</a></td><td><div class="vb"><i style="width:${tot?v/tot*100:0}%"></i></div></td><td>${v} гол.</td></tr>`).join('');
+}
+async function loadVotes(){if(!NOMINEES.length)return;try{votes=await DB.votes();$('#verr').textContent=''}catch(e){$('#verr').textContent='Не удалось загрузить голоса. Обнови страницу.'}renderVotes()}
+async function castVote(id){if(store.get('pg_vote',null)==id)return;try{await DB.vote(id);await loadVotes()}catch(e){$('#verr').textContent='Голос не отправился, попробуй ещё раз.'}}
+const vgo=i=>{vidx=(i+NOMINEES.length)%NOMINEES.length;vsl.scrollTo({left:vidx*vsl.clientWidth})};
+vsl.addEventListener('scroll',()=>{vidx=Math.round(vsl.scrollLeft/vsl.clientWidth)},{passive:true});
+$('#vprv').addEventListener('click',e=>{e.preventDefault();vgo(vidx-1)});
+$('#vnxt').addEventListener('click',e=>{e.preventDefault();vgo(vidx+1)});
+vsl.addEventListener('keydown',e=>{if(e.key=='ArrowLeft'){e.preventDefault();vgo(vidx-1)}if(e.key=='ArrowRight'){e.preventDefault();vgo(vidx+1)}});
+
+/* ====== КАЛЕНДАРЬ ====== */
+function grid(y,m,sel){
+  const days=new Date(y,m+1,0).getDate(),off=(new Date(y,m,1).getDay()+6)%7;
+  let h='<table class="cal"><tr>'+'пн вт ср чт пт сб вс'.split(' ').map(x=>`<th>${x}</th>`).join('')+'</tr><tr>'+'<td></td>'.repeat(off);
+  for(let d=1;d<=days;d++){const k=`${y}-${pad(m+1)}-${pad(d)}`;h+=byDate[k]?`<td class="has${k==sel?' on':''}"><a href="#" data-date="${k}" title="${byDate[k].length} фото">${d}</a></td>`:`<td>${d}</td>`;if((off+d)%7==0&&d<days)h+='</tr><tr>'}
+  return h+'</tr></table>';
+}
+let cm=(PHOTOS.filter(p=>p.date).map(p=>p.date).sort().pop()||'2026-12').slice(5,7)-1;
+function renderCal(){
+  $('#cTitle').textContent=MON[cm]+' 2026';$('#cGrid').innerHTML=grid(2026,cm);
+  const ms=MEETS.filter(m=>m.date&&+m.date.slice(5,7)-1==cm).sort((a,b)=>a.date<b.date?-1:1);
+  $('#mlist').innerHTML=ms.length?ms.map(m=>`<li><a href="#" data-date="${m.date}"><b>${fmt(m.date).slice(0,5)}</b></a> · ${esc(m.title)} <span class="mut">(${(byDate[m.date]||[]).length})</span></li>`).join(''):'<li class="mut">В этом месяце встреч нет.</li>';
+  $('#mstrip').innerHTML=MON.map((x,i)=>{const n=MEETS.filter(m=>m.date&&+m.date.slice(5,7)-1==i).length;return `<button data-cmon="${i}" class="${n?'has':''}${i==cm?' cur':''}">${x.slice(0,3)}${n?' · '+n:''}</button>`}).join('');
+}
+renderCal();
+$('#cPrev').addEventListener('click',()=>{cm=Math.max(0,cm-1);renderCal()});
+$('#cNext').addEventListener('click',()=>{cm=Math.min(11,cm+1);renderCal()});
+$('#mstrip').addEventListener('click',e=>{const b=e.target.closest('[data-cmon]');if(b){cm=+b.dataset.cmon;renderCal()}});
+$('#mN').textContent=`встреч с датой: ${MEETS.filter(m=>m.date).length}`;
+
+/* ====== БЛОГ и КОММЕНТЫ: имя + текст + «Отправить» ====== */
+function renderComments(arr){
+  $('#cN').textContent=arr.length;
+  $('#clist').innerHTML=arr.map(c=>`<div class="cm"><div class="a"><a>${esc(c.name)}</a><div class="ava">${esc((c.name.replace(/[^\p{L}\d]/gu,'')[0]||'?').toUpperCase())}</div></div><div class="b"><span class="mut" style="font-size:14px">${when(c)}</span>\n${esc(c.text)}${(c.photos||[]).filter(id=>byId[id]).length?`<div class="cph">${c.photos.filter(id=>byId[id]).map(id=>`<button data-photo="${id}" aria-label="Открыть фото">${pic(byId[id])}</button>`).join('')}</div>`:''}</div></div>`).join('');
+}
+async function load(kind){try{const a=await DB.list(kind);renderComments(a||[])}catch(e){$('#cerr').textContent='Не удалось загрузить. Обнови страницу.'}}
+function wire(form,kind,f){
+  const el=k=>$('#'+f+k);el('name').value=store.get('pg_name','');
+  $(form).addEventListener('submit',async e=>{
+    e.preventDefault();const err=el('err'),btn=$(form+' button[type=submit]');
+    if(el('hp').value)return; // ловушка для спам-ботов
+    const row={name:el('name').value.trim(),text:el('text').value.trim()};if(att.length)row.photos=[...att];
+    if(!row.name||!row.text){err.textContent='Напиши имя и текст.';return}
+    const k='pg_last_'+kind;if(Date.now()-store.get(k,0)<20000){err.textContent='Подожди пару секунд перед следующей отправкой.';return}
+    btn.disabled=true;err.textContent='';
+    try{await DB.add(kind,row);store.set(k,Date.now());store.set('pg_name',row.name);el('text').value='';att=[];renderAtt();await load(kind)}
+    catch(e2){err.textContent='Не отправилось, попробуй ещё раз.'}
+    btn.disabled=false;
+  });
+}
+/* прикреплённые к комменту фото */
+let att=[],pickM='';
+function renderAtt(){$('#attList').innerHTML=att.map(id=>`<span class="achip">${pic(byId[id])}<button type="button" data-unatt="${id}" aria-label="Убрать">×</button></span>`).join('');$('#attBtn').textContent=att.length?`📎 Прикреплено ${att.length} из 4 — ещё`:'📎 Прикрепить фото'}
+function openPick(){
+  const ps=pickM?PHOTOS.filter(p=>p.meet==pickM):PHOTOS;
+  openPop('Прикрепить фото к комменту',`<select id="pickM" style="width:100%;padding:8px;font-size:16px"><option value="">Все встречи (${PHOTOS.length})</option>${MEETS.map(m=>`<option value="${esc(m.title)}"${m.title==pickM?' selected':''}>${esc(m.title)}</option>`).join('')}</select><p class="mut" style="margin:6px 0 0">Можно выбрать до 4 фото.</p><div class="pick">${ps.map(p=>`<button data-att="${p.id}" class="${att.includes(p.id)?'on':''}">${pic(p)}</button>`).join('')}</div><button class="apply" id="pickDone">Готово</button>`);
+  $('#pickM').addEventListener('change',e=>{pickM=e.target.value;openPick()});
+}
+$('#attBtn').addEventListener('click',openPick);
+$('#lbcm').addEventListener('click',()=>{const p=lbList[lbI];if(!att.includes(p.id)&&att.length<4)att.push(p.id);renderAtt();closeLB();$('#cform').scrollIntoView({behavior:'smooth'});$('#ctext').focus({preventScroll:true})});
+wire('#cform','comments','c');
+
+/* ====== ПОПАП: календарик и люди ====== */
+const ov=$('#ov');let calM=0;
+const openPop=(title,html)=>{$('#popT').textContent=title;$('#popB').innerHTML=html;ov.hidden=false;$('#popX').focus()};
+function closePop(){ov.hidden=true}
+const thumbs=arr=>`<div class="th">${arr.map(p=>`<button data-goto="${p.id}">${pic(p)}фото #${pad(p.n)} · ${fmt(p.date)}</button>`).join('')}</div>`;
+function openDate(k){
+  if(k)calM=+k.slice(5,7)-1;const has=k&&byDate[k];
+  openPop('Фото по датам',`<div class="mnav"><button data-cm="-1" aria-label="Предыдущий месяц">‹</button>${MON[calM]} 2026<button data-cm="1" aria-label="Следующий месяц">›</button></div>${grid(2026,calM,k)}`+
+    (has?`<p style="margin:12px 0 0"><b>${fmt(k)}</b> · ${esc(has[0].meet)} · ${has.length} шт.</p>${thumbs(has)}<button class="apply" data-filter="date" data-val="${k}">Показать в слайдере только этот день</button>`:`<p class="mut">Выбери день, отмеченный оранжевым.</p>`));
+}
+function openPerson(name){
+  const arr=ofPerson(name);
+  openPop('Фото по людям',`<div class="pchips">${PEOPLE.map(x=>`<button data-person="${esc(x)}" class="${x==name?'cur':''}">${esc(x)} (${ofPerson(x).length})</button>`).join('')}</div><b>${esc(name)}</b> — ${arr.length} фото${thumbs(arr)}<button class="apply" data-filter="person" data-val="${esc(name)}">Показать в слайдере только эти фото</button>`);
+}
+$('#popX').addEventListener('click',closePop);
+ov.addEventListener('click',e=>{if(e.target==ov)closePop()});
+
+/* ====== ЛАЙТБОКС с зумом ====== */
+const lb=$('#lb'),img=$('#lbimg'),stage=$('#stage');let lbList=[],lbI=0,z=1,x=0,y=0;
+const apply=()=>{if(z<=1){z=1;x=y=0}img.style.transform=`translate(${x}px,${y}px) scale(${z})`;$('#z1').textContent=Math.round(z*100)+'%';stage.style.cursor=z>1?'grab':'zoom-in'};
+function openLB(id){lbList=list.some(p=>p.id==id)?list:PHOTOS;lbI=lbList.findIndex(p=>p.id==id);lb.hidden=false;showLB();$('#lbx').focus()}
+function showLB(){const p=lbList[lbI];z=1;apply();const f=String(p.n).padStart(3,'0');img.innerHTML=p.video?`<video class="ph big" src="videos/${f}.mp4" poster="photos/${f}.jpg" controls autoplay playsinline></video>`:pic(p,true);['zi','zo','z1'].forEach(i=>$('#'+i).hidden=!!p.video);setTimeout(()=>{$('#lbc').textContent=`${p.video?'видео':'фото'} ${lbI+1} из ${lbList.length}`});$('#lbc').textContent=`фото ${lbI+1} из ${lbList.length}`;
+  $('#lbcap').innerHTML=`<b>Кто в кадре:</b> ${plinks(p)}<br><b>Когда:</b> ${p.date?`<a href="#" data-date="${p.date}">${fmt(p.date)}</a>`:fmt(p.date)} · <b>Где:</b> ${esc([p.meet,p.place].filter(Boolean).join(' — '))}`}
+function closeLB(){lb.hidden=true;img.innerHTML=''}
+const step=d=>{lbI=(lbI+d+lbList.length)%lbList.length;showLB()};
+const zoom=f=>{z=Math.min(5,Math.max(1,z*f));apply()};
+$('#lbp').addEventListener('click',()=>step(-1));$('#lbn').addEventListener('click',()=>step(1));
+$('#zi').addEventListener('click',()=>zoom(1.4));$('#zo').addEventListener('click',()=>zoom(1/1.4));
+$('#z1').addEventListener('click',()=>{z=1;apply()});$('#lbx').addEventListener('click',closeLB);
+stage.addEventListener('wheel',e=>{if(e.target.closest('video'))return;e.preventDefault();zoom(e.deltaY<0?1.15:1/1.15)},{passive:false});
+stage.addEventListener('dblclick',e=>{if(e.target.closest('video'))return;z=z>1?1:2.5;apply()});
+const ptr=new Map();let last=null,pinch=0;
+stage.addEventListener('pointerdown',e=>{if(e.target.closest('.lbn,video'))return;ptr.set(e.pointerId,e);stage.setPointerCapture(e.pointerId);last={x:e.clientX,y:e.clientY};if(ptr.size==2){const[a,b]=[...ptr.values()];pinch=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}});
+stage.addEventListener('pointermove',e=>{if(!ptr.has(e.pointerId))return;ptr.set(e.pointerId,e);
+  if(ptr.size==2){const[a,b]=[...ptr.values()],dd=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);if(pinch)zoom(dd/pinch);pinch=dd;return}
+  if(z>1&&last){x+=e.clientX-last.x;y+=e.clientY-last.y;apply()}last={x:e.clientX,y:e.clientY}});
+const up=e=>{ptr.delete(e.pointerId);if(ptr.size<2)pinch=0;last=null};
+stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
+
+/* ====== Общие клики ====== */
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-att],[data-unatt],#pickDone,[data-vgo],[data-photo],[data-date],[data-person],[data-goto],[data-filter],[data-vote],[data-cm],[data-jump],#freset');if(!a)return;
+  e.preventDefault();const d=a.dataset;
+  if(d.att){const i=att.indexOf(d.att);if(i>=0)att.splice(i,1);else if(att.length<4)att.push(d.att);a.classList.toggle('on',att.includes(d.att));renderAtt();return}
+  if(d.unatt){att=att.filter(x=>x!=d.unatt);renderAtt();return}
+  if(a.id=='pickDone'){closePop();return}
+  if(a.id=='freset')setFilter(null);
+  else if(d.photo)openLB(d.photo);
+  else if(d.date)openDate(d.date);
+  else if(d.person)openPerson(d.person);
+  else if(d.goto)gotoPhoto(d.goto);
+  else if(d.filter)setFilter(d.filter,d.val);
+  else if(d.vote)castVote(d.vote);
+  else if(d.vgo){vgo(+d.vgo);vsl.scrollIntoView({behavior:'smooth',block:'center'})}
+  else if(d.cm){calM=Math.min(11,Math.max(0,calM+ +d.cm));openDate(null)}
+  else if(d.jump){const el=document.getElementById(d.jump);el.scrollIntoView({behavior:'smooth'});const f=el.querySelector('input');if(f&&el.tagName=='FORM')f.focus({preventScroll:true})}
+});
+document.addEventListener('keydown',e=>{
+  if(e.key=='Escape'){if(!ov.hidden)closePop();else closeLB()}
+  if(!lb.hidden&&ov.hidden){if(e.key=='ArrowLeft')step(-1);if(e.key=='ArrowRight')step(1);if(e.key=='+'||e.key=='=')zoom(1.4);if(e.key=='-')zoom(1/1.4)}
+});
+addEventListener('resize',()=>{for(const [el,i] of [[sl,idx],[vsl,vidx]]){el.style.scrollBehavior='auto';el.scrollLeft=i*el.clientWidth;el.style.scrollBehavior=''}});
+
+/* ====== Счётчик посещений ====== */
+DB.hit().then(n=>$('#cnt').textContent=String(n).padStart(6,'0')).catch(()=>{});
+$('#mode').textContent=LIVE?'':'демо-режим: голоса, посты и комменты пока видны только в твоём браузере';
+$('#online').textContent=3+Math.floor(Math.random()*5); // декоративно
+
+renderSlider();loadVotes();load('comments');
+}
+</script>
+</body>
+</html>

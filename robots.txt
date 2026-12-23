@@ -1,0 +1,6 @@
+User-agent: *
+# Сама страница открыта для роботов, чтобы они увидели запрет индексации (noindex) в index.html.
+# Фото и видео закрыты, чтобы они не попали в поиск по картинкам.
+Disallow: /photos/
+Disallow: /thumbs/
+Disallow: /videos/
