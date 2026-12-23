@@ -11,12 +11,15 @@
 ## Свой домен
 Settings → Pages → Custom domain → впиши домен → Save. У регистратора домена добавь CNAME-запись на `ТВОЙ-НИК.github.io`. Поставь галочку Enforce HTTPS, когда она станет доступна.
 
-## Общие голоса, посты, комменты и счётчик (Supabase)
+## Общие голоса, комменты и счётчик (Firebase)
 Пока это не сделано, сайт в демо-режиме: каждый видит только свои голоса и комменты.
-1. supabase.com → New project.
-2. SQL Editor → вставь весь `supabase.sql` → Run.
-3. Settings → API: скопируй Project URL и anon public key.
-4. В `index.html` найди строку `const SUPABASE={url:'',key:''};` и вставь их туда (на GitHub можно прямо в браузере: открыть файл → карандаш → Commit).
+1. console.firebase.google.com → Create a project (Google Analytics можно выключить).
+2. Build → Firestore Database → Create database → регион в Европе (например `eur3`) → Start in production mode.
+3. Вкладка Rules → удали всё и вставь содержимое `firestore.rules` → Publish.
+4. ⚙ Project settings → General → Your apps → значок `</>` (Web) → любое имя, Firebase Hosting НЕ включать → Register app.
+5. Скопируй значения `apiKey`, `authDomain`, `projectId`, `appId` в строку `const FIREBASE={...}` в `index.html`.
+
+Удалить неприятный коммент: консоль Firebase → Firestore Database → коллекция `comments` → документ → Delete.
 
 ## Поисковики
 Сайт закрыт от индексации: в `index.html` стоит `noindex`, а `robots.txt` не пускает роботов к фото и видео. В Google сайт не найдётся, но любой, у кого есть ссылка (или кто найдёт репозиторий), сможет его открыть.
