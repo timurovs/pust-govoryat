@@ -59,5 +59,9 @@ language sql security definer set search_path = public as $$
   update counter set n = n + (case when inc then 1 else 0 end) where id = 1 returning n;
 $$;
 
+-- в новых проектах Supabase таблицы не открываются сайту сами: права выдаём явно
+grant usage on schema public to anon;
+grant select, insert on comments to anon;
+grant usage, select on sequence comments_id_seq to anon;
 grant execute on function cast_vote(text, text) to anon;
 grant execute on function hit(boolean) to anon;
